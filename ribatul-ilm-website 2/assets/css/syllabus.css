@@ -1,0 +1,56 @@
+/* Ribatul Ilm — syllabus page */
+.sy-intro{display:flex;flex-wrap:wrap;gap:1rem 3rem;align-items:center;justify-content:space-between;margin-bottom:2rem}
+.sy-intro .lede{margin:0;max-width:44ch}
+.sy-key{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.35rem;font-weight:600}
+.sy-key li{display:flex;align-items:center;gap:.6rem}
+.sy-key .ar{font-size:1.05rem;font-weight:700;color:var(--muted)}
+.sq{display:inline-block;width:.8rem;height:.8rem;flex:none}
+.d-anc .sq{background:var(--gold)} .d-rev .sq{background:var(--terra)} .d-phi .sq{background:var(--navy)}
+.d-anc{--dom:#8a6a24} .d-rev{--dom:var(--terra)} .d-phi{--dom:var(--navy)} .d-thesis{--dom:var(--ink)}
+.sy-key .d-anc{color:#8a6a24} .sy-key .d-rev{color:var(--terra)} .sy-key .d-phi{color:var(--navy)}
+
+/* language tabs */
+.sy-tabs{display:flex;gap:.5rem;border-bottom:2px solid var(--navy);margin-bottom:2rem}
+.sy-tabs button{font:inherit;font-size:1.15rem;font-weight:600;color:var(--navy);background:transparent;border:1.5px solid var(--rule);border-bottom:0;border-radius:10px 10px 0 0;padding:.55rem 1.4rem;min-height:44px;cursor:pointer;margin-bottom:-2px}
+.sy-tabs button[lang="ar"]{font-family:'Amiri',serif}
+.sy-tabs button[aria-selected="true"]{background:var(--navy);color:var(--paper);border-color:var(--navy)}
+
+/* contents */
+.sy-toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 2.5rem;background:var(--cream);border:1px solid var(--rule);padding:1.2rem 1.5rem;margin-bottom:3rem}
+.sy-toc p{margin:0 0 .4rem;font-weight:600;color:var(--navy)}
+.sy-toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.3rem 1.2rem}
+.sy-toc a{color:var(--terra)}
+
+/* years and tracks */
+.sy-year,.sy-track{padding:2.5rem 0;border-top:2px solid var(--navy);scroll-margin-top:1rem}
+.sy-year h3,.sy-track h3{font-size:clamp(1.8rem,3vw,2.3rem);font-weight:600;color:var(--navy);margin:0 0 1.5rem;display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+.sy-badge{display:inline-block;background:var(--navy);color:var(--paper);font-size:1rem;font-weight:600;padding:.25rem .75rem;border-radius:6px;line-height:1.4}
+.sy-grid{column-count:2;column-gap:3rem}
+.sy-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem}
+.sy-yr{margin:0 0 1rem}
+
+/* categories */
+.sy-cat{break-inside:avoid;margin:0 0 1.6rem;padding-top:.5rem;border-top:2px solid var(--dom)}
+.sy-cat h4{margin:0 0 .4rem;font-size:1.35rem;font-weight:600;color:var(--dom)}
+.sy-cat ul{list-style:none;margin:0;padding:0}
+.sy-cat li{margin:0 0 .35rem;line-height:1.45}
+.sy-cat cite{font-style:italic}
+.subj{color:var(--muted)}
+.sy-sub{margin:.6rem 0 .25rem;font-weight:600;color:var(--dom)}
+.sy-aside{break-inside:avoid;background:var(--cream);border:1px solid var(--rule);border-top:3px solid var(--navy);padding:1rem 1.2rem;margin:0 0 1.6rem}
+.sy-aside h4{margin:0;color:var(--navy);font-size:1.3rem;font-weight:600}
+.sy-aside p{margin:.2rem 0 .6rem;color:var(--muted)}
+.sy-aside ul{list-style:none;margin:0;padding:0;font-weight:600}
+.sy-aside li{margin:.2rem 0}
+.t-anc{color:#8a6a24} .t-rev{color:var(--terra)} .t-phi{color:var(--navy)}
+
+/* Arabic panel */
+.sy-panel[lang="ar"]{font-family:'Amiri',serif;font-size:1.15rem;line-height:1.8}
+.sy-panel[lang="ar"] h3,.sy-panel[lang="ar"] h4,.sy-panel[lang="ar"] .sy-badge,.sy-panel[lang="ar"] .sy-toc p{font-family:'Amiri',serif;font-weight:700}
+.sy-panel[lang="ar"] .sy-cat h4{font-size:1.3rem}
+.sy-panel[lang="ar"] .lat{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic}
+
+@media (max-width:900px){
+  .sy-grid{column-count:1}
+  .sy-two,.sy-toc{grid-template-columns:minmax(0,1fr)}
+}
