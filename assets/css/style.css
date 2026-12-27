@@ -83,7 +83,7 @@ html[lang="bn"] .section h2{line-height:1.4}
 .programme{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:2.5rem;padding:2.5rem 0;border-top:1px solid var(--rule)}
 .programme:first-of-type{border-top:2px solid var(--navy)}
 .programme .length{font-size:3.2rem;font-weight:600;color:var(--terra);line-height:1}
-.programme .length span{display:block;font-size:1.15rem;color:var(--muted);font-weight:500;margin-top:.4rem}
+.programme .length > span:last-child {display:block;font-size:1.15rem;color:var(--muted);font-weight:500;margin-top:.4rem}
 .tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.2rem 2rem;padding:0;margin:1rem 0 0;list-style:none}
 .tracks li{padding:.55rem 0;border-bottom:1px solid var(--rule)}
 .note{background:var(--cream);border:1px solid var(--rule);padding:1.4rem 1.6rem;max-width:var(--measure);margin-top:2rem}
